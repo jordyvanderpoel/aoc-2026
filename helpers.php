@@ -17,3 +17,11 @@ function readChars(string $path): array
 
     return $content === '' ? [] : str_split($content);
 }
+
+/**
+ * Read a file as a 2D grid of characters: $matrix[row][col].
+ */
+function readMatrix(string $path): array
+{
+    return array_map('str_split', readLines($path));
+}
